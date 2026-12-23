@@ -65,7 +65,7 @@ function App() {
   useEffect(() => {
     const loadEvents = async () => {
       try {
-        const response = await fetch("http://localhost:5000/api/events");
+        const response = await fetch("/api/events");
 
         if (!response.ok) {
           throw new Error("Failed to fetch events");
@@ -106,7 +106,7 @@ function App() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/registrations/${eventId}`,
+        `/api/registrations/${eventId}`,
         {
           method: "POST",
           headers: {
@@ -145,7 +145,7 @@ function App() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/registrations/my",
+        "/api/registrations/my",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -186,7 +186,7 @@ function App() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/registrations/${registrationId}`,
+        `/api/registrations/${registrationId}`,
         {
           method: "DELETE",
           headers: {

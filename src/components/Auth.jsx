@@ -58,7 +58,7 @@ function Auth() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/auth/${isLogin ? "login" : "signup"}`,
+        `/api/auth/${isLogin ? "login" : "signup"}`,
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },

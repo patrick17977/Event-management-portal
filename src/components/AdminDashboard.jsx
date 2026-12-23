@@ -26,7 +26,7 @@ function AdminDashboard() {
   const fetchEvents = async () => {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/events"
+        "/api/events"
       );
 
       const data = await response.json();
@@ -71,8 +71,8 @@ function AdminDashboard() {
 
       const response = await fetch(
         isEditing
-          ? `http://localhost:5000/api/admin/events/${editingEventId}`
-          : "http://localhost:5000/api/admin/events",
+          ? `/api/admin/events/${editingEventId}`
+          : "/api/admin/events",
         {
           method: isEditing ? "PUT" : "POST",
           headers: {
@@ -160,7 +160,7 @@ function AdminDashboard() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/admin/events/${eventId}`,
+        `/api/admin/events/${eventId}`,
         {
           method: "DELETE",
           headers: {
